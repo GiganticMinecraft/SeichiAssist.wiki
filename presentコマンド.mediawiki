@@ -3,7 +3,7 @@
 
 コマンドの実装については[https://github.com/GiganticMinecraft/SeichiAssist/blob/master/src/main/scala/com/github/unchama/seichiassist/subsystems/present/bukkit/command/PresentCommand.scala PresentCommand.scala@master]を参照。
 
-このページと`PresentCommand.scala`の内容に矛盾がある場合は、`PresentCommand.scala`の内容が優先する。
+このページと<code>PresentCommand.scala</code>の内容に矛盾がある場合は、<code>PresentCommand.scala</code>の内容が優先する。
 == 使い方 ==
 ゲーム内のヘルプについては<code>/present help</code>を参照。
 
