@@ -10,9 +10,15 @@
 1. ビルドが通ったらレビュワーからApproveをもらえるのを待つ。Change Requestedされたら指摘された部分の修正を加える
 
 ※1: :bulb: [good first issue](https://github.com/GiganticMinecraft/SeichiAssist/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%22good+first+issue%22)は簡単と判定されたissueのラベルです。初めて取り組まれる方はこちらからとりくまれると良いかもしれません。
+
 ※2: `feature`という名前でブランチを作成したと仮定しますが、名前は何でも良いです。ただし、わかりやすい名前であることが推奨されます。
+
 ※3: 例えばREADMEの誤字修正や、新規機能の実装など
+
 ※4: コミットメッセージは記入することが必須なので、わかりやすい要約など (例: `[fix] アイテムが増えるバグの修正`) を記してください。ただし、コミット履歴についている`[fix]`、`[update]`、`[delete]`など (正規表現で言えば`^\[[a-z]+\](?=.*)$`) の部分はつけなくても構いません。
+
 ※5: 例えばKisaragiEffectiveなら[KisaragiEffective/SeichiAssist](https://github.com/KisaragiEffective/SeichiAssist)
+
 ※6: ただし、GiganticMinecraft/SeichiAssistに書き込み権限を持っている場合は、GiganticMinecraft/SeichiAssistにpushすることもできます。
+
 ※7: バグ修正を含む場合は `close #12345` などをつけるほうが望ましい。
