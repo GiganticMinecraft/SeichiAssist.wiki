@@ -5,9 +5,13 @@
 1. ローカルのマシンでブランチをdevelopの最新コミットから作成する (※2)
 1. 必要な改変を加える (※3)
 1. gitでcommitする (※4)
-1. 自分のGitHubのレポジトリへpushする (※5) (※6)
+1. 必要なだけ繰り返して、sbtでビルドを走らせる
+1. ビルドが通ったら自分のGitHubのレポジトリへpushする (※5) (※6)
 1. Pull Requestを作成する (※7)
-1. ビルドが通ったらレビュワーからApproveをもらえるのを待つ。Change Requestedされたら指摘された部分の修正を加える
+1. GitHub側のビルドが通ることを祈る (※8)
+1. レビュワーがレビューするのを待つ。
+  * Approvedされたらほとんど何もしなくて良い。
+  * Change Requestedされたら指摘された部分の修正を加える。
 
 ※1: :bulb: [good first issue](https://github.com/GiganticMinecraft/SeichiAssist/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%22good+first+issue%22)は簡単と判定されたissueのラベルです。初めて取り組まれる方はこちらからとりくまれると良いかもしれません。
 
@@ -21,4 +25,6 @@
 
 ※6: ただし、GiganticMinecraft/SeichiAssistに書き込み権限を持っている場合は、GiganticMinecraft/SeichiAssistにpushすることもできます。
 
-※7: バグ修正を含む場合は `close #12345` などをつけるほうが望ましい。
+※7: バグ修正を含む場合は [`close #12345`](https://docs.github.com/ja/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) などをつけるほうが望ましい。
+
+※8: 通常はローカルのビルドが成功したならGitHubのビルドも成功する。
